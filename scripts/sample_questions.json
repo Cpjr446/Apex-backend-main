@@ -1,0 +1,40 @@
+[
+  {
+    "title": "SQL Join Types",
+    "description": "Which join returns all rows from the left table, and matching rows from the right table?",
+    "difficulty": "EASY",
+    "topic": "DBMS",
+    "category": "CS",
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      { "text": "INNER JOIN", "isCorrect": false },
+      { "text": "LEFT JOIN", "isCorrect": true },
+      { "text": "RIGHT JOIN", "isCorrect": false },
+      { "text": "FULL JOIN", "isCorrect": false }
+    ],
+    "correctAnswer": "LEFT JOIN",
+    "explanation": "LEFT JOIN (or LEFT OUTER JOIN) returns all records from the left table and matched records from the right table.",
+    "timeLimit": 20,
+    "points": 100,
+    "tags": ["sql", "dbms-basics"]
+  },
+  {
+    "title": "Time Complexity of Binary Search",
+    "description": "What is the worst-case time complexity of binary search on a sorted array of size n?",
+    "difficulty": "EASY",
+    "topic": "DSA",
+    "category": "CS",
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      { "text": "O(1)", "isCorrect": false },
+      { "text": "O(log n)", "isCorrect": true },
+      { "text": "O(n)", "isCorrect": false },
+      { "text": "O(n log n)", "isCorrect": false }
+    ],
+    "correctAnswer": "O(log n)",
+    "explanation": "Binary search divides the search space in half with each comparison, yielding O(log n) worst-case time complexity.",
+    "timeLimit": 15,
+    "points": 100,
+    "tags": ["algorithms", "searching"]
+  }
+]

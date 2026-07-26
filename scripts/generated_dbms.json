@@ -1,0 +1,105 @@
+[
+  {
+    "title": "Role of a DBMS",
+    "description": "What is the primary function of a Database Management System (DBMS)?",
+    "difficulty": "EASY",
+    "topic": "DBMS",
+    "category": "CS",
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      {
+        "text": "To design graphic user interfaces",
+        "isCorrect": false
+      },
+      {
+        "text": "To manage and organize data efficiently",
+        "isCorrect": true
+      },
+      {
+        "text": "To create web pages",
+        "isCorrect": false
+      },
+      {
+        "text": "To compile programming code",
+        "isCorrect": false
+      }
+    ],
+    "correctAnswer": "To manage and organize data efficiently",
+    "explanation": "A Database Management System (DBMS) is a software system used for storing, retrieving, and running queries on data. Its primary function is to manage and organize data efficiently, ensuring data integrity, security, and easy access for multiple users and applications. It is not involved in GUI design, web page creation, or code compilation.",
+    "timeLimit": 15,
+    "points": 100,
+    "tags": [
+      "DBMS basics",
+      "data management"
+    ]
+  },
+  {
+    "title": "Structured Query Language",
+    "description": "Which language is commonly used to interact with and manage data in relational databases?",
+    "difficulty": "EASY",
+    "topic": "DBMS",
+    "category": "CS",
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      {
+        "text": "Java",
+        "isCorrect": false
+      },
+      {
+        "text": "SQL (Structured Query Language)",
+        "isCorrect": true
+      },
+      {
+        "text": "Python",
+        "isCorrect": false
+      },
+      {
+        "text": "C++",
+        "isCorrect": false
+      }
+    ],
+    "correctAnswer": "SQL (Structured Query Language)",
+    "explanation": "SQL, or Structured Query Language, is the standard language for relational database management systems. It is used to perform various operations like creating databases, tables, inserting data, querying data, updating data, and deleting data. Java, Python, and C++ are general-purpose programming languages, not specifically designed for direct database interaction in the same way SQL is.",
+    "timeLimit": 15,
+    "points": 100,
+    "tags": [
+      "SQL",
+      "relational database"
+    ]
+  },
+  {
+    "title": "Primary Key Definition",
+    "description": "In a relational database, what is a Primary Key?",
+    "difficulty": "EASY",
+    "topic": "DBMS",
+    "category": "CS",
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      {
+        "text": "A field that contains confidential information",
+        "isCorrect": false
+      },
+      {
+        "text": "A field (or set of fields) that uniquely identifies each record in a table",
+        "isCorrect": true
+      },
+      {
+        "text": "A field used to store large text documents",
+        "isCorrect": false
+      },
+      {
+        "text": "A field that links two tables together (a foreign key)",
+        "isCorrect": false
+      }
+    ],
+    "correctAnswer": "A field (or set of fields) that uniquely identifies each record in a table",
+    "explanation": "A Primary Key is a special relational database table column (or combination of columns) designated to uniquely identify all table records. It must contain unique values for each row and cannot contain NULL values. While a foreign key links two tables, it is not the primary key itself; it references a primary key in another table. The other options describe general field characteristics or unrelated concepts.",
+    "timeLimit": 15,
+    "points": 100,
+    "tags": [
+      "primary key",
+      "database concepts",
+      "relational model"
+    ]
+  }
+]

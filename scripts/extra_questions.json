@@ -1,0 +1,249 @@
+[
+  {
+    "title": "OSI Routing Layer",
+    "description": "Which layer of the OSI model is responsible for routing packets across different networks?",
+    "difficulty": "EASY",
+    "topic": "CN",
+    "category": "CS",
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      { "text": "Physical Layer", "isCorrect": false },
+      { "text": "Data Link Layer", "isCorrect": false },
+      { "text": "Network Layer", "isCorrect": true },
+      { "text": "Transport Layer", "isCorrect": false }
+    ],
+    "correctAnswer": "Network Layer",
+    "explanation": "The Network Layer (Layer 3) handles routing, logical addressing (IP), and packet forwarding across network boundaries.",
+    "timeLimit": 15,
+    "points": 100,
+    "tags": ["cn", "osi-model", "routing"]
+  },
+  {
+    "title": "HTTP Default Port",
+    "description": "What is the default TCP port used for unencrypted HTTP web traffic?",
+    "difficulty": "EASY",
+    "topic": "CN",
+    "category": "CS",
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      { "text": "21", "isCorrect": false },
+      { "text": "80", "isCorrect": true },
+      { "text": "443", "isCorrect": false },
+      { "text": "8080", "isCorrect": false }
+    ],
+    "correctAnswer": "80",
+    "explanation": "HTTP defaults to port 80, while HTTPS (encrypted) defaults to port 443.",
+    "timeLimit": 15,
+    "points": 100,
+    "tags": ["cn", "ports", "http"]
+  },
+  {
+    "title": "DNS Function",
+    "description": "What is the primary function of the Domain Name System (DNS)?",
+    "difficulty": "EASY",
+    "topic": "CN",
+    "category": "CS",
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      { "text": "To secure web browser connections using encryption", "isCorrect": false },
+      { "text": "To translate human-readable domain names into IP addresses", "isCorrect": true },
+      { "text": "To dynamically assign IP addresses to hosts on a local network", "isCorrect": false },
+      { "text": "To route email traffic between mail servers", "isCorrect": false }
+    ],
+    "correctAnswer": "To translate human-readable domain names into IP addresses",
+    "explanation": "DNS acts like the phone book of the internet, resolving domain names (like google.com) to machine-readable IP addresses.",
+    "timeLimit": 15,
+    "points": 100,
+    "tags": ["cn", "dns", "basics"]
+  },
+  {
+    "title": "TCP vs UDP",
+    "description": "Which of the following is a primary characteristic that distinguishes TCP from UDP?",
+    "difficulty": "MEDIUM",
+    "topic": "CN",
+    "category": "CS",
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      { "text": "TCP is faster and has lower overhead than UDP", "isCorrect": false },
+      { "text": "TCP is connectionless, while UDP is connection-oriented", "isCorrect": false },
+      { "text": "TCP guarantees ordered, reliable delivery of packets, while UDP does not", "isCorrect": true },
+      { "text": "TCP operates at the Application Layer, while UDP operates at the Transport Layer", "isCorrect": false }
+    ],
+    "correctAnswer": "TCP guarantees ordered, reliable delivery of packets, while UDP does not",
+    "explanation": "TCP is a connection-oriented transport protocol that guarantees delivery and packet ordering. UDP is connectionless and lightweight, offering no delivery guarantees.",
+    "timeLimit": 20,
+    "points": 100,
+    "tags": ["cn", "tcp", "udp", "transport-layer"]
+  },
+  {
+    "title": "IPv4 Address Size",
+    "description": "What is the size of a standard IPv4 address?",
+    "difficulty": "EASY",
+    "topic": "CN",
+    "category": "CS",
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      { "text": "16 bits", "isCorrect": false },
+      { "text": "32 bits", "isCorrect": true },
+      { "text": "64 bits", "isCorrect": false },
+      { "text": "128 bits", "isCorrect": false }
+    ],
+    "correctAnswer": "32 bits",
+    "explanation": "IPv4 addresses are 32 bits long, represented as four octets in dotted-decimal format (e.g. 192.168.1.1). IPv6 addresses are 128 bits long.",
+    "timeLimit": 15,
+    "points": 100,
+    "tags": ["cn", "ipv4", "addressing"]
+  },
+  {
+    "title": "MAC Address Size",
+    "description": "What is the size of a standard physical Media Access Control (MAC) address?",
+    "difficulty": "EASY",
+    "topic": "CN",
+    "category": "CS",
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      { "text": "32 bits", "isCorrect": false },
+      { "text": "48 bits", "isCorrect": true },
+      { "text": "64 bits", "isCorrect": false },
+      { "text": "128 bits", "isCorrect": false }
+    ],
+    "correctAnswer": "48 bits",
+    "explanation": "A MAC address is a 48-bit physical address (6 bytes) burned into a Network Interface Card (NIC).",
+    "timeLimit": 15,
+    "points": 100,
+    "tags": ["cn", "mac-address", "physical-layer"]
+  },
+  {
+    "title": "DHCP Protocol Role",
+    "description": "What is the primary purpose of the Dynamic Host Configuration Protocol (DHCP)?",
+    "difficulty": "EASY",
+    "topic": "CN",
+    "category": "CS",
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      { "text": "To route packets between different subnets", "isCorrect": false },
+      { "text": "To translate private IP addresses into public IP addresses", "isCorrect": false },
+      { "text": "To dynamically allocate and assign IP addresses and network configuration to devices", "isCorrect": true },
+      { "text": "To verify client authentication credentials before granting access", "isCorrect": false }
+    ],
+    "correctAnswer": "To dynamically allocate and assign IP addresses and network configuration to devices",
+    "explanation": "DHCP automates the assignment of IP addresses, subnet masks, gateways, and other IP parameters to client devices.",
+    "timeLimit": 15,
+    "points": 100,
+    "tags": ["cn", "dhcp", "protocols"]
+  },
+  {
+    "title": "CPU Scheduling Role",
+    "description": "What is the primary role of the CPU Scheduler in a multitasking operating system?",
+    "difficulty": "EASY",
+    "topic": "OS",
+    "category": "CS",
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      { "text": "To manage disk partitions and swap file sizes", "isCorrect": false },
+      { "text": "To select which process in the ready queue should execute next on the CPU", "isCorrect": true },
+      { "text": "To translate logical addresses into physical memory frame addresses", "isCorrect": false },
+      { "text": "To monitor hardware temperature and adjust fan speeds", "isCorrect": false }
+    ],
+    "correctAnswer": "To select which process in the ready queue should execute next on the CPU",
+    "explanation": "The CPU scheduler (short-term scheduler) decides which of the ready, in-memory processes is allocated CPU execution time.",
+    "timeLimit": 15,
+    "points": 100,
+    "tags": ["os", "scheduler", "processes"]
+  },
+  {
+    "title": "Virtual Memory Swapping",
+    "description": "In an OS with virtual memory, what is the term used for moving inactive memory pages from RAM to secondary storage (disk)?",
+    "difficulty": "MEDIUM",
+    "topic": "OS",
+    "category": "CS",
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      { "text": "Caching", "isCorrect": false },
+      { "text": "Paging out (or Swapping out)", "isCorrect": true },
+      { "text": "Interleaving", "isCorrect": false },
+      { "text": "Preemption", "isCorrect": false }
+    ],
+    "correctAnswer": "Paging out (or Swapping out)",
+    "explanation": "Paging out/Swapping out is the process of moving memory pages to a swap space on disk when physical RAM is needed for other processes.",
+    "timeLimit": 20,
+    "points": 100,
+    "tags": ["os", "memory-management", "virtual-memory"]
+  },
+  {
+    "title": "ACID Properties in DBMS",
+    "description": "In a database management system, which ACID property ensures that all operations in a transaction are completed successfully or none are?",
+    "difficulty": "EASY",
+    "topic": "DBMS",
+    "category": "CS",
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      { "text": "Atomicity", "isCorrect": true },
+      { "text": "Consistency", "isCorrect": false },
+      { "text": "Isolation", "isCorrect": false },
+      { "text": "Durability", "isCorrect": false }
+    ],
+    "correctAnswer": "Atomicity",
+    "explanation": "Atomicity represents the 'all-or-nothing' execution of a transaction. If any part of the transaction fails, the entire transaction is rolled back.",
+    "timeLimit": 15,
+    "points": 100,
+    "tags": ["dbms", "transactions", "acid"]
+  },
+  {
+    "title": "SQL SELECT Clause",
+    "description": "What SQL clause is used to filter records in a database query?",
+    "difficulty": "EASY",
+    "topic": "DBMS",
+    "category": "CS",
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      { "text": "GROUP BY", "isCorrect": false },
+      { "text": "WHERE", "isCorrect": true },
+      { "text": "ORDER BY", "isCorrect": false },
+      { "text": "HAVING", "isCorrect": false }
+    ],
+    "correctAnswer": "WHERE",
+    "explanation": "The WHERE clause is used to filter rows that meet a specified condition in SELECT, UPDATE, or DELETE statements.",
+    "timeLimit": 15,
+    "points": 100,
+    "tags": ["dbms", "sql", "basics"]
+  },
+  {
+    "title": "Foreign Key Purpose",
+    "description": "What is the primary purpose of a Foreign Key in a relational database?",
+    "difficulty": "EASY",
+    "topic": "DBMS",
+    "category": "CS",
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      { "text": "To uniquely identify each record in its own table", "isCorrect": false },
+      { "text": "To establish and enforce a link/relationship between two tables", "isCorrect": true },
+      { "text": "To encrypt sensitive column values from unauthorized access", "isCorrect": false },
+      { "text": "To store large binary objects such as images and files", "isCorrect": false }
+    ],
+    "correctAnswer": "To establish and enforce a link/relationship between two tables",
+    "explanation": "A foreign key is a column or group of columns in one table that references the primary key of another table, creating a relationship between the two.",
+    "timeLimit": 15,
+    "points": 100,
+    "tags": ["dbms", "foreign-key", "relationships"]
+  },
+  {
+    "title": "Database Indexing Purpose",
+    "description": "Why would an administrator add an index to a database column?",
+    "difficulty": "MEDIUM",
+    "topic": "DBMS",
+    "category": "CS",
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      { "text": "To enforce unique values in the column", "isCorrect": false },
+      { "text": "To speed up data retrieval operations on that column", "isCorrect": true },
+      { "text": "To compress the column data and save disk storage", "isCorrect": false },
+      { "text": "To automatically back up the column values", "isCorrect": false }
+    ],
+    "correctAnswer": "To speed up data retrieval operations on that column",
+    "explanation": "Indexes are used to quickly locate data without having to search every row in a database table every time a query is run, significantly improving SELECT query speeds.",
+    "timeLimit": 20,
+    "points": 100,
+    "tags": ["dbms", "indexing", "performance"]
+  }
+]

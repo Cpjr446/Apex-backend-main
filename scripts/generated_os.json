@@ -1,0 +1,186 @@
+[
+  {
+    "title": "Context Switching Overhead",
+    "description": "Which of the following operations typically consumes the most CPU time during a context switch between two processes?",
+    "difficulty": "MEDIUM",
+    "topic": "OS",
+    "category": "CS",
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      {
+        "text": "Updating the Program Counter (PC)",
+        "isCorrect": false
+      },
+      {
+        "text": "Saving and restoring CPU registers (including PC, stack pointer, etc.)",
+        "isCorrect": true
+      },
+      {
+        "text": "Invalidating the Translation Lookaside Buffer (TLB)",
+        "isCorrect": false
+      },
+      {
+        "text": "Switching the kernel stack",
+        "isCorrect": false
+      }
+    ],
+    "correctAnswer": "Saving and restoring CPU registers (including PC, stack pointer, etc.)",
+    "explanation": "A context switch involves saving the state of the currently running process and loading the state of the next process to run. The most significant overhead, in terms of CPU cycles, comes from saving all the general-purpose registers, floating-point registers, program counter, stack pointer, and other control registers of the outgoing process, and then loading those for the incoming process. While TLB invalidation and kernel stack switching do contribute to overhead, the extensive register saving and restoring is generally the most time-consuming part. Updating just the Program Counter is a trivial part of the overall register save/restore operation.",
+    "timeLimit": 30,
+    "points": 100,
+    "tags": [
+      "process management",
+      "context switch",
+      "CPU",
+      "performance"
+    ]
+  },
+  {
+    "title": "Virtual Memory Role",
+    "description": "What is the primary purpose of virtual memory in an operating system?",
+    "difficulty": "MEDIUM",
+    "topic": "OS",
+    "category": "CS",
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      {
+        "text": "To increase the physical RAM capacity of the system.",
+        "isCorrect": false
+      },
+      {
+        "text": "To allow processes to use a logical address space larger than the physical memory, and provide memory protection.",
+        "isCorrect": true
+      },
+      {
+        "text": "To speed up disk I/O operations by caching frequently accessed data.",
+        "isCorrect": false
+      },
+      {
+        "text": "To enable multiple CPUs to access the same memory concurrently without conflicts.",
+        "isCorrect": false
+      }
+    ],
+    "correctAnswer": "To allow processes to use a logical address space larger than the physical memory, and provide memory protection.",
+    "explanation": "Virtual memory is a memory management technique that gives an application program the illusion that it has contiguous working memory (its own address space), while in fact, it may be physically fragmented and may even overflow into secondary storage. Its primary purposes are to allow processes to use an address space larger than the available physical RAM, facilitate memory protection between processes, and simplify memory management for programmers by abstracting away physical memory details. It does not increase physical RAM capacity, nor is its primary goal to speed up disk I/O (though swapping involves disk I/O) or directly manage multi-CPU access (which is handled by concurrency control mechanisms).",
+    "timeLimit": 30,
+    "points": 100,
+    "tags": [
+      "memory management",
+      "virtual memory",
+      "paging",
+      "memory protection"
+    ]
+  },
+  {
+    "title": "Deadlock Conditions",
+    "description": "Which of the following is NOT one of the four necessary conditions for a deadlock to occur in a system?",
+    "difficulty": "MEDIUM",
+    "topic": "OS",
+    "category": "CS",
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      {
+        "text": "Mutual Exclusion",
+        "isCorrect": false
+      },
+      {
+        "text": "Resource Preemption",
+        "isCorrect": true
+      },
+      {
+        "text": "Hold and Wait",
+        "isCorrect": false
+      },
+      {
+        "text": "No Preemption",
+        "isCorrect": false
+      },
+      {
+        "text": "Circular Wait",
+        "isCorrect": false
+      }
+    ],
+    "correctAnswer": "Resource Preemption",
+    "explanation": "The four necessary conditions for a deadlock to occur, as defined by Coffman et al., are: Mutual Exclusion (resources cannot be shared), Hold and Wait (a process holds at least one resource and is waiting for others), No Preemption (resources cannot be forcibly taken away), and Circular Wait (a circular chain of processes exists where each process is waiting for a resource held by the next process in the chain). Resource Preemption is the opposite of 'No Preemption' and, if allowed, can be used as a strategy to prevent or recover from deadlocks. Therefore, 'Resource Preemption' is NOT a condition for deadlock; rather, its absence ('No Preemption') is.",
+    "timeLimit": 30,
+    "points": 100,
+    "tags": [
+      "deadlock",
+      "concurrency",
+      "synchronization",
+      "resource management"
+    ]
+  },
+  {
+    "title": "Page Fault Handling",
+    "description": "When a page fault occurs, what is the operating system's immediate next step after determining the requested page is valid but not in memory?",
+    "difficulty": "MEDIUM",
+    "topic": "OS",
+    "category": "CS",
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      {
+        "text": "Terminate the process as it tried to access invalid memory.",
+        "isCorrect": false
+      },
+      {
+        "text": "Swap out a page from physical memory to make room for the requested page.",
+        "isCorrect": true
+      },
+      {
+        "text": "Increment the process's priority to ensure it gets CPU time quickly.",
+        "isCorrect": false
+      },
+      {
+        "text": "Directly fetch the page from the CPU cache.",
+        "isCorrect": false
+      }
+    ],
+    "correctAnswer": "Swap out a page from physical memory to make room for the requested page.",
+    "explanation": "A page fault indicates that a process tried to access a page that is part of its logical address space but is currently not present in physical memory. If the page is valid (meaning the process is allowed to access it), the OS must bring it into physical memory. If there's no free frame, the OS uses a page replacement algorithm to select a victim page to swap out to disk, making space for the new page. Terminating the process is only done if the access is invalid. Fetching from CPU cache is not relevant here, as the page isn't in main memory, let alone cache. Incrementing priority is not a direct response to resolve the page fault itself.",
+    "timeLimit": 30,
+    "points": 100,
+    "tags": [
+      "virtual memory",
+      "page fault",
+      "memory management",
+      "paging"
+    ]
+  },
+  {
+    "title": "Round Robin Scheduling",
+    "description": "Which of the following is a key characteristic and primary advantage of the Round Robin (RR) CPU scheduling algorithm?",
+    "difficulty": "MEDIUM",
+    "topic": "OS",
+    "category": "CS",
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      {
+        "text": "It always provides the minimum average waiting time for processes.",
+        "isCorrect": false
+      },
+      {
+        "text": "It ensures fairness and provides good response time for interactive processes.",
+        "isCorrect": true
+      },
+      {
+        "text": "It requires processes to declare their burst times in advance.",
+        "isCorrect": false
+      },
+      {
+        "text": "It prioritizes short jobs to run to completion before longer ones.",
+        "isCorrect": false
+      }
+    ],
+    "correctAnswer": "It ensures fairness and provides good response time for interactive processes.",
+    "explanation": "Round Robin is a preemptive scheduling algorithm designed for time-sharing systems. It assigns each process a small unit of CPU time, called a time quantum or time slice. When a process's time quantum expires, it is preempted and added to the end of the ready queue. This approach ensures that all processes get a fair share of the CPU time in a cyclic manner, preventing starvation. This fairness leads to good response times, especially crucial for interactive applications where users expect quick feedback. It does not necessarily provide minimum average waiting time (SJF often does this) or require prior knowledge of burst times. It also doesn't prioritize short jobs in the same way Shortest Job First (SJF) does.",
+    "timeLimit": 30,
+    "points": 100,
+    "tags": [
+      "CPU scheduling",
+      "Round Robin",
+      "scheduling algorithms",
+      "fairness"
+    ]
+  }
+]
